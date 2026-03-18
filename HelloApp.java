@@ -1,9 +1,15 @@
 public class HelloApp {
-    public static void main(String[] args) {
-        if(args.length > 0) {
-            System.out.println("Hello " + args[0]);
+     public static void main(String[] args) {
+
+        String name;
+
+        // Check if user provided argument
+        if (args.length > 0) {
+            name = args[0];
         } else {
-            System.out.println("Please enter your name");
+            name = "World"; // default value
         }
+
+        System.out.println("Hello " + name);
     }
 }
